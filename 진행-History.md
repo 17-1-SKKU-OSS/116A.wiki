@@ -5,3 +5,7 @@
 - Django project 가입
 - Django 번역 사이트 참여
 > Django project가 다른 project와 다른 점은 issue를 보낼 수 없고 pull-request만 가능하다는 점이다. 또한, 자체 번역사이트( www.transifex.com/django/django )가 따로 존재하여 번역을 통해 project에 적극적으로 참여할 수 있다는 점이다. 따라서, 번역사이트에 가입을 신청하고 번역에 참여하기로 했다.
+- 홈페이지 테마 적용
+- Django 번역 작업 종료
+- Django tutorial 및 blog예제 작성
+- 홈페이지 제작 완성
