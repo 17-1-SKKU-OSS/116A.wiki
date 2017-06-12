@@ -9,3 +9,31 @@
 - Django 번역 작업 종료
 - Django tutorial 및 blog예제 작성
 - 홈페이지 제작 완성
+
+## 개인별 진행사항
+## 김호승
+- 프로젝트 선정
+- 장고 튜토리얼 작성
+- wiki 관리
+- zinnia blog 사용해보기
+- 번역 참여
+
+
+[[ images/profile.png ]]
+
+
+## 이지현
+- wiki관리
+- 홈페이지 css
+- 번역 참여
+
+
+[[ images/profile3.jpg ]]
+
+
+## 오정호
+- 홈페이지 틀 제작
+- wiki관리
+- 번역 참여
+
+[[ images/profile2.jpg ]]
